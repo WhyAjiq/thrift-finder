@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Preloved Finder</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Preloved Finder</h1>
+  <p>Search the thrift rack by item, colour, brand or size.</p>
+  <input id="q" type="search" placeholder="Try: blue denim jaket" aria-label="Search items">
+  <div class="controls">
+    <select id="cat" aria-label="Category"><option value="">All categories</option></select>
+    <select id="sort" aria-label="Sort"><option value="score">Best match</option><option value="low">Lowest price</option><option value="high">Highest price</option></select>
+  </div>
+</header>
+<main><p id="status" aria-live="polite"></p><div id="results"></div></main>
+<script src="data.js"></script><script src="search.js"></script><script src="app.js"></script>
+</body></html>
