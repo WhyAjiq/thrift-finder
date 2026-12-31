@@ -1,6 +1,6 @@
 # Lab 6
 # Preloved Finder: a thrift shop search using Web IR
-ITT588 Final Lab Work. Group members: _add names and IDs_
+ITT588 Final Lab Work. Group members:
 
 **Video demo:**
 
